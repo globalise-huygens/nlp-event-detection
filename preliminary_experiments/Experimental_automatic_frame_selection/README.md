@@ -36,3 +36,7 @@ This code matches the predicates in relevant_predicates_pilot_df.ods to frames i
 
 ## find_english_frame_matches2.py
 contains the functions used by get_relevant_frames.py. The functions are based on those in find_english_frame_matches but differ in the fact that they deal with mpodern Dutch translations in different columns and multiple translations per column. 
+
+## related documentation
+
+Report in google docs: https://docs.google.com/document/d/1LGbhKMUFJBdJap-3t8Y5LmVX8nTOBvj_3biqTHBuBYk/edit?tab=t.0#heading=h.yf96vm8ifkee
